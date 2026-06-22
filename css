@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(0, 0, 0);
+    font-family: arial, sans-serif;
+}
+p{
+    color: antiquewhite;
+    text-align: center;
+}
+h1{
+    color: antiquewhite;
+    text-align: center;
+}
+a{
+    color: antiquewhite;
+    text-align: center;
+    align-items: center;
+}
+.youtube{
+    align-items: center;
+    text-align: center;
+}
